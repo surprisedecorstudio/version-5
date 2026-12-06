@@ -34,7 +34,7 @@
   const inOcc = (id) => PACKAGES.filter((p) => p.category === id);
   const fromPrice = (list) => { const ps = list.filter((p) => p.price).map((p) => p.price); return ps.length ? Math.min(...ps) : null; };
   const priceText = (p) => (p.price ? rupees(p.price) : T("On request", "On request"));
-  const photoFor = (p) => p.image || (GALLERY.find((g) => g.cat === p.category) || {}).src || "images/hero-1.webp";
+  const photoFor = (p) => p.image || (GALLERY.find((g) => g.cat === p.category) || {}).src || "images/birthday-126.webp";
 
   /* ---------- Booking state (kept for the visit, shared across packages) ---------- */
   const SLOTS = [["morning", "Morning", "8 am – 12 pm"], ["afternoon", "Afternoon", "12 – 4 pm"], ["evening", "Evening", "4 – 8 pm"], ["night", "Night", "8 – 11 pm"]];
